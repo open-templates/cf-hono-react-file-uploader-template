@@ -1,9 +1,11 @@
 ---
 type: Feature
 title: Purpose
-description: Minimal GitHub repo template with community docs and automation, no app code.
-tags: [github, template]
-timestamp: 2026-07-15T00:00:00Z
+description: Fullstack Hono + React file uploader on Cloudflare Workers.
+tags: [fullstack, hono, react, cloudflare, files]
+timestamp: 2026-08-15T00:00:00Z
 ---
 
-Community docs, Dependabot, CODEOWNERS, and issue/PR scaffolding from [@open-templates](https://github.com/open-templates). Application code is added by adopters after init.
+# Purpose
+
+A **single-repository** fullstack template: React SPA for upload UI and a Hono Worker for file classification, metadata extraction, and ephemeral previews. Files are processed in memory and not persisted.

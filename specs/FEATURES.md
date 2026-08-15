@@ -1,5 +1,11 @@
-# Feature specification (legacy path)
+# Features (contract)
 
-Replaced by the [Open Knowledge Format (OKF) v0.1](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md) bundle at the repository root.
+| Feature | API / UI | Auth |
+|---------|----------|------|
+| Health | `GET /health` | Public |
+| Upload | `POST /api/upload` | Public (in-memory processing) |
+| File uploader UI | React `src/app/` | Public |
 
-**Start here:** [index.md](../index.md)
+Supported kinds: image (PNG/JPEG), text (txt/json), PDF, ZIP. Unsupported → `415`.
+
+See numbered specs under `specs/features/`.

@@ -1,19 +1,31 @@
-# Instructions — repo-display-name
+# Agent & developer instructions — repo-name
 
-Guide for maintainers and coding agents working on **owner-username/repo-name**.
+Fullstack **Hono + React** Cloudflare Worker file uploader. Upload files to inspect metadata and previews in memory.
 
-## First steps
+## What ships out of the box
 
-1. Customize [README.md](README.md) for your stack.
-2. Edit [`.github/dependabot.yml`](.github/dependabot.yml) (ecosystem, directory).
-3. Never commit secrets; use `.env.example` only.
-4. Batch [CHANGELOG.md](CHANGELOG.md) updates per release (conventional commits).
+| Surface | Route / area | Description |
+|---------|----------------|-------------|
+| `GET /health` | API | Liveness probe |
+| `POST /api/upload` | API | File metadata + preview |
+| React app | `src/app/` | Upload UI and history |
 
-## CHANGELOG workflow
+Details: [`index.md`](index.md)
 
-Use `feat:`, `fix:`, `docs:` prefixes. Group changes per release — see [Keep a Changelog](https://keepachangelog.com/).
+## Local development
 
----
+```bash
+npm install
+npm run dev
+```
+
+## Deploy
+
+```bash
+npm run deploy
+```
+
+Update `wrangler.toml` before production deploy.
 
 ## Repository documents
 

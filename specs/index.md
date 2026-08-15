@@ -1,5 +1,10 @@
-# Moved
+# Features
 
-The OKF bundle root is at the repository root.
+Numbered concepts for agents and maintainers.
 
-**Start here:** [index.md](../index.md)
+* [01 — Purpose](features/01-purpose.md)
+* [02 — Health endpoint](features/02-health-endpoint.md)
+* [03 — Upload endpoint](features/03-upload-endpoint.md)
+* [04 — Middleware](features/04-middleware.md)
+* [05 — Fullstack runtime](features/05-fullstack-runtime.md)
+* [06 — Extension guidelines](features/06-extension-guidelines.md)

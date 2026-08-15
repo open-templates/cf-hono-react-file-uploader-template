@@ -1,6 +1,8 @@
 # Features
 
 * [01 — Purpose](01-purpose.md)
-* [02 — Init workflow](02-init-workflow.md)
-* [03 — GitHub automation](03-github-automation.md)
-* [04 — Extension guidelines](04-extension-guidelines.md)
+* [02 — Health endpoint](02-health-endpoint.md)
+* [03 — Upload endpoint](03-upload-endpoint.md)
+* [04 — Middleware](04-middleware.md)
+* [05 — Fullstack runtime](05-fullstack-runtime.md)
+* [06 — Extension guidelines](06-extension-guidelines.md)
