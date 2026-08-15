@@ -11,4 +11,4 @@ Adopter files with placeholders (`owner-username`, `repo-name`, `author-display-
 | `index.html` | Root index.html |
 | `LICENSE`, `CHANGELOG.md`, … | Root (via common manifest) |
 
-See [specs/README.md](../../specs/README.md) in the workspace maintainer docs.
+See [docs/INIT_TEMPLATE.md](../docs/INIT_TEMPLATE.md).

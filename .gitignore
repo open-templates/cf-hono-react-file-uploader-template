@@ -118,3 +118,4 @@ temp/
 
 # --- Wrangler / Cloudflare (if used) ---
 .wrangler/
+.vite/

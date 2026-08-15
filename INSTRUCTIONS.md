@@ -2,6 +2,25 @@
 
 Use this file when turning this template into a **production fullstack app** on Cloudflare Workers (Hono API + React SPA in one repository).
 
+## Two layers
+
+| Location | Purpose |
+|----------|---------|
+| **Root** (hosted template) | Public face with `@open-templates` branding until adopters run init |
+| **`templates/`** | Adopter files with `owner-username`, `repo-name`, and related placeholders |
+
+`./scripts/init-from-template.sh` copies `templates/` → root and removes `scripts/` when finished. See [`docs/INIT_TEMPLATE.md`](docs/INIT_TEMPLATE.md).
+
+### Included automation
+
+| Asset | Role |
+|-------|------|
+| `.github/dependabot.yml` | npm + GitHub Actions dependency PRs |
+| `.github/workflows/dependabot-signature.yml` | Amends Dependabot commits with `Co-authored-by` |
+| `.github/CODEOWNERS` | Default review ownership |
+
+Add CI (build, typecheck, deploy) when you customize the project.
+
 ## What ships out of the box
 
 | Surface | Route / area | Description |
