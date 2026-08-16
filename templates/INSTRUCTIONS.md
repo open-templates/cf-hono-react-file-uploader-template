@@ -23,9 +23,11 @@ npm run dev
 
 ```bash
 npm run deploy
+npm run deploy:staging
+npm run deploy:production
 ```
 
-Update `wrangler.toml` before production deploy.
+Copy `.dev.vars.example` to `.dev.vars` for local dev. Update `wrangler.toml` before production deploy.
 
 ## Repository documents
 

@@ -39,6 +39,8 @@ See [`index.md`](index.md) for architecture and extension guidance.
 | `npm run dev` | Vite + Worker (local fullstack) |
 | `npm run build` | Production client + Worker bundle |
 | `npm run deploy` | Build and `wrangler deploy` |
+| `npm run deploy:staging` | Build and deploy with `ENVIRONMENT=staging` |
+| `npm run deploy:production` | Build and deploy with `ENVIRONMENT=production` |
 | `npm run typecheck` | TypeScript |
 | `npm run init` | Copy `templates/` → root (after fork) |
 
@@ -46,6 +48,7 @@ See [`index.md`](index.md) for architecture and extension guidance.
 
 | Variable | Required | Purpose |
 |----------|----------|---------|
+| `ENVIRONMENT` | No | `development` (local via `.dev.vars`), `staging`, or `production` (`wrangler.toml` `[env.*]`) |
 | `ALLOWED_ORIGINS` | No | Comma-separated CORS origins (only if calling API from another origin) |
 
 ## License

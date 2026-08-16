@@ -3,19 +3,19 @@ import { ThemeToggle } from "@/components/theme-toggle";
 import { cn } from "@/lib/utils";
 
 export function AppHeader() {
-  const apiStatus = useApiHealth();
+  const { status: healthStatus, environment } = useApiHealth();
 
   const statusLabel =
-    apiStatus === "checking"
+    healthStatus === "checking"
       ? "Checking API…"
-      : apiStatus === "online"
-        ? "API online"
+      : healthStatus === "online"
+        ? `API online (${environment})`
         : "API offline";
 
   const statusColor =
-    apiStatus === "checking"
+    healthStatus === "checking"
       ? "bg-yellow-500"
-      : apiStatus === "online"
+      : healthStatus === "online"
         ? "bg-green-500"
         : "bg-red-500";
 

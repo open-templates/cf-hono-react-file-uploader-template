@@ -60,8 +60,12 @@ curl http://localhost:5173/health
 
 ```bash
 npm run build
-npm run deploy
+npm run deploy              # default worker
+npm run deploy:staging      # ENVIRONMENT=staging
+npm run deploy:production   # ENVIRONMENT=production
 ```
+
+Copy `.dev.vars.example` to `.dev.vars` for local dev (`ENVIRONMENT=development`).
 
 Configure `wrangler.toml` `name` and routes before production. See Cloudflare docs for custom domains and secrets.
 
@@ -69,6 +73,7 @@ Configure `wrangler.toml` `name` and routes before production. See Cloudflare do
 
 | Variable | Required | Notes |
 |----------|----------|-------|
+| `ENVIRONMENT` | No | `development` (local), `staging`, or `production` — set via `.dev.vars` or `wrangler.toml` `[env.*]` |
 | `ALLOWED_ORIGINS` | No | CORS; only needed for cross-origin API calls |
 
 ## After “Use this template”
